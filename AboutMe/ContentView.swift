@@ -9,13 +9,26 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
+        ZStack {
+            Color
+                .white
+                .ignoresSafeArea()
+            
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+                Text("Charlotte W")
+                    .font(.title)
+                    .foregroundColor(Color.blue)
+                    .bold()
+                Spacer()
+                .frame(height: 10)
+                Image("RockyMountains4")
+                    .resizable()
+                    .aspectRatio(contentMode:.fit)
+                    .padding(.horizontal, 12.0)
+                    
+            }
         }
-        .padding()
+        
     }
 }
 
